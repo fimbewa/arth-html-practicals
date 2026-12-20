@@ -1,9 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Arth Computer Course</title><style>body{margin:0;background:#fff;font:18px Arial,sans-serif}section{display:none}section:target{display:block}section:target~main{display:none}img{display:block;width:100%;height:auto;margin:auto}main{padding:32px;max-width:640px;margin:auto}a{display:block;margin:18px 0;color:#184d74}</style></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arth Computer Course</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #333; background: #fff; font-family: Arial, sans-serif; }
+    .page { display: none; }
+    .page:target { display: block; }
+    .page:target ~ .home { display: none; }
+    .home { max-width: 700px; margin: 50px auto; padding: 24px; }
+    .home a { display: block; padding: 20px; margin: 16px 0; background: #edf3f7; color: #184d74; text-decoration: none; }
+    /* News article styles */
+    .news-header { background: #142b40; color: white; padding: 24px 6%; font: bold 36px Georgia, serif; }
+    .news-nav { display: flex; flex-wrap: wrap; gap: 24px; padding: 14px 6%; border-bottom: 3px solid #bf743d; }
+    .news-nav a { color: #142b40; font-weight: bold; text-decoration: none; }
+    .news-content { max-width: 960px; margin: auto; padding: 32px; }
+    .category { color: #a55123; font-weight: bold; font-size: 14px; text-transform: uppercase; }
+    .news-content h1 { font: bold clamp(30px, 4vw, 48px)/1.14 Georgia, serif; margin: 12px 0; }
+    .byline { color: #777; font-size: 14px; border-bottom: 1px solid #ddd; padding-bottom: 18px; }
+    figure { margin: 25px 0; }
+    figure img { width: 100%; max-height: 400px; object-fit: cover; display: block; }
+    figcaption { font-size: 14px; color: #666; margin-top: 8px; }
+    .news-content p { line-height: 1.75; font-size: 18px; }
+    .news-content .byline { font-size: 14px; }
+    /* Restaurant menu styles */
+    .bistro-header { text-align: center; padding: 40px 20px 20px; }
+    .bistro-header h1 { color: #87471e; font-size: clamp(36px, 5vw, 50px); }
+    .bistro-header p { color: #777; font-style: italic; font-size: 18px; }
+    .menu { max-width: 1260px; margin: auto; padding: 0 32px 32px; }
+    .menu h2 { color: #87471e; font-size: 32px; border-bottom: 2px solid #87471e; padding-bottom: 14px; margin-top: 44px; }
+    .menu-item { border-bottom: 1px dashed #ddd; padding: 18px 0 28px; }
+    .item-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+    .menu h3 { color: #41844a; font-size: 23px; margin: 0; }
+    .price { font-size: 20px; white-space: nowrap; }
+    .menu-item p { margin: 8px 0 0; line-height: 1.5; }
+    footer { text-align: center; padding: 22px; color: #777; }
+    footer a { color: #184d74; }
+    @media (max-width: 600px) { .menu, .news-content { padding: 20px; } .menu h3, .price { font-size: 18px; } }
+  </style>
+</head>
 <body>
-<section id="news-article"><img src="42a39505-02d2-4611-bbaf-e851d8ea4c77" alt="Original news article screenshot" style="max-width:1413px" onerror="this.onerror=null;this.src='https://arth-html-practicals.insightfulcairn64.chatgpt.site/news-screenshot.webp'"></section>
-<section id="html-bistro"><img src="82a776e7-9aad-4f37-84fa-26487e3576a6" alt="Original HTML Bistro screenshot" style="max-width:1536px" onerror="this.onerror=null;this.src='https://arth-html-practicals.insightfulcairn64.chatgpt.site/bistro-screenshot.webp'"></section>
-<main><h1>Arth Computer Course</h1><a href="#news-article">News Article</a><a href="#html-bistro">The HTML Bistro</a></main>
-<script>function title(){document.title=location.hash==='#news-article'?'News Article':location.hash==='#html-bistro'?'The HTML Bistro':'Arth Computer Course'}title();addEventListener('hashchange',title)</script>
-</body></html>
+  <!-- Practical 1: News article -->
+  <section class="page" id="news-article">
+    <header class="news-header">India News Desk</header>
+    <nav class="news-nav">
+      <a href="#">Home</a>
+      <a href="#news-article">India</a>
+      <a href="#news-article">Technology</a>
+      <a href="#html-bistro">Bistro Menu</a>
+    </nav>
+    <article class="news-content">
+      <span class="category">India | Technology</span>
+      <h1>India plans homegrown anti-drone defence technology</h1>
+      <p class="byline">HTML news exercise | 6 December 2021</p>
+      <figure>
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Quadcopter_camera_drone_in_flight.jpg/960px-Quadcopter_camera_drone_in_flight.jpg" alt="A camera quadcopter flying in the sky">
+        <figcaption>Illustrative drone photograph: Josh Sorenson, <a href="https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg">Wikimedia Commons</a> (CC0).</figcaption>
+      </figure>
+      <p><strong>JAISALMER:</strong> In December 2021, Union Home Minister Amit Shah discussed the development of Indian-made anti-drone technology at a Border Security Force event in Rajasthan.</p>
+      <p>He said the BSF, National Security Guard and Defence Research and Development Organisation were working together on a domestic system to support border security.</p>
+      <p>Shah recognised the service of border personnel and emphasised the importance of providing modern technology and healthcare support to security forces.</p>
+      <p><small>Educational summary based on the supplied newspaper clipping. This is not an official news site.</small></p>
+    </article>
+    <footer><a href="#">Back to practicals</a></footer>
+  </section>
+
+  <!-- Practical 2: Restaurant menu -->
+  <section class="page" id="html-bistro">
+    <header class="bistro-header">
+      <h1>The HTML Bistro</h1>
+      <p>A taste of perfectly structured cuisine.</p>
+    </header>
+    <div class="menu">
+      <section>
+        <h2>Appetizers</h2>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Classic Bruschetta</h3><span class="price">$8.50</span></div>
+          <p>Toasted baguette slices topped with fresh diced tomatoes, basil, garlic, and a drizzle of balsamic glaze.</p>
+        </div>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Crispy Calamari</h3><span class="price">$12.00</span></div>
+          <p>Lightly fried calamari rings served with a tangy marinara sauce and lemon wedges.</p>
+        </div>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Spinach Artichoke Dip</h3><span class="price">$10.00</span></div>
+          <p>Creamy blend of spinach, artichoke hearts, and cheese, baked golden brown and served with warm tortilla chips.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Main Courses</h2>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Grilled Salmon with Asparagus</h3><span class="price">$24.00</span></div>
+          <p>Pan-seared Atlantic salmon fillet, served with roasted asparagus and a lemon-dill butter sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Chicken Alfredo Fettuccine</h3><span class="price">$19.50</span></div>
+          <p>Tender grilled chicken breast tossed with fettuccine pasta in a rich, creamy Parmesan Alfredo sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="item-heading"><h3>Vegetable Lasagna (V)</h3><span class="price">$18.00</span></div>
+          <p>Layers of pasta, roasted vegetables, tomato sauce and melted cheese.</p>
+        </div>
+      </section>
+    </div>
+    <footer><a href="#">Back to practicals</a></footer>
+  </section>
+
+  <main class="home">
+    <h1>Arth Computer Course</h1>
+    <a href="#news-article">News Article</a>
+    <a href="#html-bistro">The HTML Bistro</a>
+    <a href="https://github.com/fimbewa/arth-html-practicals/blob/main/index.html">View HTML and CSS source code</a>
+  </main>
+  <script>
+    function updateTitle() {
+      document.title = location.hash === '#news-article' ? 'News Article' : location.hash === '#html-bistro' ? 'The HTML Bistro' : 'Arth Computer Course';
+    }
+    updateTitle();
+    window.addEventListener('hashchange', updateTitle);
+  </script>
+</body>
+</html>
